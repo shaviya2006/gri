@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrillMaster POS (Simple)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<navbar class="nav">
+
+    <h1><center> GrillMaster POS</center></h1>
+</navbar>
+    <h2>Menu Items</h2>
+    <div class="items" id="itemList"></div>
+
+    <h2>Cart</h2>
+    <div class="cart" id="cart"></div>
+
+    <div id="totalBox">
+        <strong>Total: Rs <span id="total">0</span></strong>
+        <br>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+    <h2>Products (CRUD)</h2>
+    <div class="crud-box">
+        <input id="pName" placeholder="Product Name">
+        <input id="pPrice" type="number" placeholder="Price">
+        <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <table>
+        <thead><tr><th>Name</th><th>Price</th><th>Action</th></tr></thead>
+        <tbody id="productTable"></tbody>
+    </table>
+
+<script src="stsrter.js"></script>
+</body>
+</html>
